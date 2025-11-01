@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web tugas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+</body>
+</html>
+<header>
+    <div class="container">
+      <a href="#" class="logo" aria-label="PointGo Home">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#9cff3f" viewBox="0 0 24 24"><path d="M21 3v18H9v-3H6v-3H3V6h3V3h18zM11 20h8V7h-1v10h-6v3zm-1 0v-6h3v3h-2v3H7z"/></svg>
+        <div>
+          GYROSTORE<br />
+          <span class="tagline">#BANYAKUNTUNGGNYA</span>
+        </div>
+      </a>
+
+      <form class="search-bar" role="search" aria-label="Search game or voucher">
+        <button type="submit" aria-label="Search"><i class="fa fa-search"></i></button>
+        <input type="text" placeholder="Cari game atau voucher disini..." aria-label="Search input" />
+      </form>
+
+      <nav aria-label="Primary">
+        <ul>
+          <li class="active"><a href="#"><i class="fa fa-home"></i> Home</a></li>
+          <li><a href="#" id="about-link"><i class="fa fa-box"></i> Tentang Kami</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Carousel Section -->
+  <section class="carousel corouse1" aria-label="Carousel promos">
+    <button class="carousel-btn left-btn" aria-label="Previous slide">&lt;</button>
+    <div class="carousel-track-container">
+      <ul class="carousel-track">
+        <li class="carousel-slide">
+          <img src="./img/baner1.jpeg" alt="Loading screen keren" />
+        </li>
+        <li class="carousel-slide current-slide">
+          <img src="./img/baner2.jpeg" alt="Evo Gun Thompson" />
+        </li>
+        <li class="carousel-slide">
+          <img src="./img/baner3.jpeg" alt="Pengendali Api" />
+        </li>
+      </ul>
+    </div>
+    <button class="carousel-btn right-btn" aria-label="Next slide">&gt;</button>
+  </section>
+
+  <!-- Produk Populer Section -->
+  <section class="product-section" id="produk" aria-label="Produk Populer dan kategori">
+    <div class="container">
+      <nav class="secondary-nav" aria-label="Kategori produk">
+        <ul>
+          <li class="active" tabindex="0">ALL</li>
+          <li tabindex="0">PRODUK POPULER</li>
+          <li tabindex="0">GAMES</li>
+          <li tabindex="0">VOUCHER</li>
+          <li tabindex="0">ENTERTAINMENT</li>
+        </ul>
+      </nav>
+
+      <h2>PRODUK POPULER</h2>
+
+      <div class="product-list">
+        <div class="product-item" tabindex="0" data-game="Mobile Legends">
+          <img src="./img/mlbb.jpeg" alt="Mobile Legends" loading="lazy" />
+          <div class="discount-tag">-16%</div>
+          <div class="product-name">Mobile Legends</div>
+        </div>
+        <div class="product-item" tabindex="0" data-game="Free Fire">
+          <img src="./img/ff.jpeg" alt="Free Fire" loading="lazy" />
+          <div class="discount-tag">-16%</div>
+          <div class="product-name">Free Fire</div>
+        </div>
+        <div class="product-item" tabindex="0" data-game="Valorant">
+          <img src="./img/valo.jpeg" alt="Valorant" loading="lazy" />
+          <div class="discount-tag">-16%</div>
+          <div class="product-name">Valorant</div>
+        </div>
+        <div class="product-item" tabindex="0" data-game="Roblox">
+          <img src="./img/roblox.jpeg" alt="Roblox" loading="lazy" />
+          <div class="discount-tag">-16%</div>
+          <div class="product-name">Roblox</div>
+        </div>
+        <div class="product-item" tabindex="0" data-game="Honor of Kings">
+          <img src="./img/hok.jpeg" alt="Honor of Kings" loading="lazy" />
+          <div class="discount-tag" style="background:#eb3d3d;">-10%</div>
+          <div class="product-name">Honor of Kings</div>
+        </div>
+        <div class="product-item" tabindex="0" data-game="Genshin Impact">
+          <img src="./img/gens.jpeg" alt="Genshin Impact" loading="lazy" />
+          <div class="discount-tag">-16%</div>
+          <div class="product-name">Genshin Impact</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- New Games Section -->
+  <section class="games-section" id="games" aria-label="Games terbaru">
+    <div class="games-container">
+      <h2 class="games-title">GAMES</h2>
+      <div class="games-grid">
+        <div class="game-card" tabindex="0" data-game="Magic Chess">
+          <img src="./img/mcgg.jpeg" alt="Magic Chess" loading="lazy" />
+          <div class="game-discount">-16%</div>
+          <div class="game-info">Magic Chess</div>
+        </div>
+        <div class="game-card" tabindex="0" data-game="Joki Honor of Kings">
+          <img src="./img/hok.jpeg" alt="Joki Honor of Kings" loading="lazy" />
+          <div class="game-discount">-13%</div>
+          <div class="game-info">Joki Honor of Kings</div>
+        </div>
+        <div class="game-card" tabindex="0" data-game="Valorant">
+          <img src="./img/valo.jpeg" alt="Valorant" loading="lazy" />
+          <div class="game-discount">-16%</div>
+          <div class="game-info">Valorant</div>
+        </div>
+        <div class="game-card" tabindex="0" data-game="EA FC Mobile">
+          <img src="./img/ea.jpeg" alt="EA FC Mobile" loading="lazy" />
+          <div></div>
+          <div class="game-info">EA FC Mobile</div>
+        </div>
+        <div class="game-card" tabindex="0" data-game="Blood Strike">
+          <img src="./img/bd.jpeg" alt="Blood Strike" loading="lazy" />
+          <div class="game-discount" style="background:#eb3d3d">-10%</div>
+          <div class="game-info">Blood Strike</div>
+        </div>
+        <div class="game-card" tabindex="0" data-game="PUBG Mobile">
+          <img src="./img/pubgm.jpeg" alt="PUBG Mobile" loading="lazy" />
+          <div></div>
+          <div class="game-info">PUBG Mobile</div>
+        </div>
+
+        <div class="game-card" tabindex="0" data-game="ROBLOX">
+          <img src="./img/roblox.jpeg" alt="ROBLOX" loading="lazy" />
+          <div></div>
+          <div class="game-info">Roblox</div>
+        </div>
+        <div class="game-card" tabindex="0" data-game="Bubble Bobble">
+          <img src="./img/boble.jpeg" alt="Bubble Bobble" loading="lazy" />
+          <div></div>
+          <div class="game-info">Bubble Bobble</div>
+        </div>
+        <div class="game-card" tabindex="0" data-game="Call of Duty">
+          <img src="./img/calof.jpeg" alt="Call of Duty" loading="lazy" />
+          <div></div>
+          <div class="game-info">Call of Duty</div>
+        </div>
+        <div class="game-card" tabindex="0" data-game="Pixel Gun 3D">
+          <img src="./img/pixel.jpeg" alt="Pixel Gun 3D" loading="lazy" />
+          <div></div>
+          <div class="game-info">Pixel Gun 3D</div>
+        </div>
+        <div class="game-card" tabindex="0" data-game="Genshin Impact">
+          <img src="./img/gens.jpeg" alt="Genshin Impact" loading="lazy" />
+          <div></div>
+          <div class="game-info">Genshin Impact</div>
+        </div>
+        <div class="game-card" tabindex="0" data-game="Zenless Zone">
+          <img src="./img/zzz.jpeg" alt="Zenless Zone" loading="lazy" />
+          <div></div>
+          <div class="game-info">Zenless Zone</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voucher Section -->
+  <section class="voucher-section" aria-label="Voucher">
+    <div class="container-voucher">
+      <h2>VOUCHER</h2>
+      <div class="voucher-list">
+        <div class="voucher-item"><img src="./img/ps.jpeg" alt="PlayStation" /></div>
+        <div class="voucher-item"><img src="./img/vi.jpeg" alt="Vidio" /></div>
+        <div class="voucher-item"><img src="./img/we.jpeg" alt="WeTV" /></div>
+        <div class="voucher-item"><img src="./img/ab.jpeg" alt="Arena Breakout" /></div>
+        <div class="voucher-item"><img src="./img/bili.jpeg "alt="Bilibili" /></div>
+        <div class="voucher-item"><img src="./img/steam.jpeg" alt="Steam" /></div>
+
+        <div class="voucher-item"><img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Spotify_icon.svg" alt="Spotify" /></div>
+        <div class="voucher-item"><img src="./img/shope.jpeg" alt="Marketplace" /></div>
+        <div class="voucher-item"><img src="./img/garena.jpeg" alt="Garena" /></div>
+        <div class="voucher-item"><img src="./img/xbox.jpeg" alt="Xbox" /></div>
+        <div class="voucher-item"><img src="./img/rg.jpeg" alt="Razer Gold" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tentang Kami Section -->
+  <section class="about-section" aria-label="Tentang Kami">
+    <div class="container-about">
+      <h2>TENTANG KAMI</h2>
+      <div class="about-content">
+        <p>Selamat datang di GYROSTORE, toko online terpercaya untuk top-up game dan voucher digital! Kami menyediakan berbagai produk gaming seperti diamonds untuk Mobile Legends, Free Fire, dan game lainnya, serta voucher untuk berbagai platform hiburan.</p>
+        <p>Dengan harga terbaik dan layanan cepat, GYROSTORE berkomitmen untuk memberikan pengalaman belanja yang aman dan nyaman. Tim kami siap membantu Anda kapan saja melalui WhatsApp.</p>
+        <p>Hubungi kami: <a href="https://wa.me/625270326695" target="_blank">WhatsApp</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div id="modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close" aria-label="Tutup modal">&times;</button>
+      <h2 id="modalTitle">HARGA MOBILE LEGENDS</h2>
+      <div id="price-list" class="price-list">
+        <!-- Harga akan dimasukkan di sini -->
+      </div>
+      <button class="order-btn" onclick="if(selectedItem){window.open('https://wa.me/625270326695?text=Halo%20saya%20ingin%20pesan%20' + encodeURIComponent(selectedItem + ' untuk ' + modalTitle.textContent.replace('HARGA ', '')), '_blank');}else{alert('Silakan pilih item harga terlebih dahulu.');}">Pesan Sekarang</button>
+    </div>
+  </div>
+
+  <script>
+    // Carousel functionality
+    const track = document.querySelector('.carousel-track');
+    const slides = Array.from(track.children);
+    const nextButton = document.querySelector('.right-btn');
+    const prevButton = document.querySelector('.left-btn');
+    const slideWidth = slides[0].getBoundingClientRect().width;
+
+    slides.forEach((slide, index) => {
+      slide.style.left = slideWidth * index + 'px';
+    });
+
+    const moveToSlide = (track, currentSlide, targetSlide) => {
+      track.style.transform = 'translateX(-' + targetSlide.style.left + ')';
+      currentSlide.classList.remove('current-slide');
+      targetSlide.classList.add('current-slide');
+    }
+
+    prevButton.addEventListener('click', e => {
+      const currentSlide = track.querySelector('.current-slide');
+      const prevSlide = currentSlide.previousElementSibling || slides[slides.length - 1];
+      moveToSlide(track, currentSlide, prevSlide);
+    });
+
+    nextButton.addEventListener('click', e => {
+      const currentSlide = track.querySelector('.current-slide');
+      const nextSlide = currentSlide.nextElementSibling || slides[0];
+      moveToSlide(track, currentSlide, nextSlide);
+    });
+
+    // Auto slide functionality
+    setInterval(() => {
+      const currentSlide = track.querySelector('.current-slide');
+      const nextSlide = currentSlide.nextElementSibling || slides[0];
+      moveToSlide(track, currentSlide, nextSlide);
+    }, 3000); // Slide every 3 seconds
+
+    // Modal popup logic
+
+    const modal = document.getElementById('modal');
+    const modalClose = document.getElementById('modal-close');
+    const priceListContainer = document.getElementById('price-list');
+    const modalTitle = document.getElementById('modalTitle');
+
+    // Sample price data per game - extendable
+    const priceData = {
+      "Mobile Legends": [
+        { item: "86 Diamonds", price: "Rp 22.000" },
+        { item: "175 Diamonds", price: "Rp 40.000" },
+        { item: "250 Diamonds", price: "Rp 65.000" },
+        { item: "340 Diamonds", price: "Rp 80.000" },
+        { item: "500 Diamonds", price: "Rp 100.000" },
+        { item: "550 Diamond", price: "Rp 110.000" },
+        { item: "610 Diamonds", price: "Rp 135.000" },
+        { item: "1000 Diamonds", price: "Rp 150.000" },
+        { item: "staright", price: "Rp 125.000" },
+        { item: "M. Bulanan", price: "Rp 150.000" }
+      ],
+      "Free Fire": [
+        { item: "100 Diamonds", price: "Rp 15.000" },
+        { item: "310 Diamonds", price: "Rp 40.000" },
+        { item: "520 Diamonds", price: "Rp 65.000" },
+        { item: "1080 Diamonds", price: "Rp 130.000" },
+        { item: "2180 Diamonds", price: "Rp 250.000" },
+        { item: "5600 Diamonds", price: "Rp 600.000" },
+        { item: "Weekly Pass", price: "Rp 50.000" },
+        { item: "Monthly Pass", price: "Rp 150.000" }
+      ],
+      "Valorant": [
+        { item: "100 VP", price: "Rp 20.000" },
+        { item: "250 VP", price: "Rp 50.000" },
+        { item: "500 VP", price: "Rp 100.000" },
+        { item: "1000 VP", price: "Rp 200.000" },
+        { item: "2000 VP", price: "Rp 400.000" },
+        { item: "Joki Rank Up", price: "Rp 150.000" },
+        { item: "Battle Pass", price: "Rp 120.000" }
+      ]
+      // Bisa tambahkan game dan daftar harga lain jika perlu
+    };
+
+    let selectedItem = null; // Variable to store selected item
+
+    // Fungsi untuk buat konten harga modal sesuai data game
+    function fillModalWithPrices(gameName) {
+      modalTitle.textContent = `HARGA ${gameName.toUpperCase()}`;
+      priceListContainer.innerHTML = '';
+      selectedItem = null; // Reset selection
+      if (priceData[gameName]) {
+        priceData[gameName].forEach(({item, price}, index) => {
+          const p = document.createElement('p');
+          p.classList.add('price-option');
+          p.innerHTML = `<span>${item}</span><span class="price">${price}</span>`;
+          p.addEventListener('click', () => {
+            // Remove selected class from all
+            document.querySelectorAll('.price-option').forEach(opt => opt.classList.remove('selected'));
+            // Add selected class to clicked
+            p.classList.add('selected');
+            selectedItem = item;
+          });
+          priceListContainer.appendChild(p);
+        });
+      } else {
+        priceListContainer.innerHTML = '<p>Harga belum tersedia untuk game ini.</p>';
+      }
+    }
+
+    // Buka modal pas klik produk atau game (contoh hanya Mobile Legends ada data)
+    document.querySelectorAll('.product-item, .game-card').forEach(el => {
+      el.addEventListener('click', () => {
+        const game = el.dataset.game || "Game";
+        fillModalWithPrices(game);
+        modal.classList.add('active');
+        modal.setAttribute('aria-hidden', 'false');
+        modal.querySelector('.modal-close').focus();
+      });
+    });
+
+    // Tutup modal
+    modalClose.addEventListener('click', () => {
+      modal.classList.remove('active');
+      modal.setAttribute('aria-hidden', 'true');
+    });
+
+    // Tutup modal jika klik di luar konten
+    modal.addEventListener('click', e => {
+      if (e.target === modal) {
+        modal.classList.remove('active');
+        modal.setAttribute('aria-hidden', 'true');
+      }
+    });
+
+    // Tutup modal dengan tombol ESC
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && modal.classList.contains('active')) {
+        modal.classList.remove('active');
+        modal.setAttribute('aria-hidden', 'true');
+      }
+    });
+
+    // Navigation functionality for secondary nav
+    const navItems = document.querySelectorAll('.secondary-nav li');
+    navItems.forEach(item => {
+      item.addEventListener('click', () => {
+        // Remove active class from all items
+        navItems.forEach(i => i.classList.remove('active'));
+        // Add active class to clicked item
+        item.classList.add('active');
+        const text = item.textContent.trim();
+        // Hide all sections by default
+        document.querySelector('.product-section').style.display = 'none';
+        document.querySelector('.games-section').style.display = 'none';
+        document.querySelector('.voucher-section').style.display = 'none';
+        if (text === 'ALL') {
+          document.querySelector('.product-section').style.display = 'block';
+          document.querySelector('.games-section').style.display = 'block';
+          document.querySelector('.voucher-section').style.display = 'block';
+        } else if (text === 'PRODUK POPULER') {
+          // Show all sections and scroll to product-section
+          document.querySelector('.product-section').style.display = 'block';
+          document.querySelector('.games-section').style.display = 'block';
+          document.querySelector('.voucher-section').style.display = 'block';
+          document.querySelector('.product-section').scrollIntoView({ behavior: 'smooth' });
+        } else if (text === 'GAMES') {
+          // Show all sections and scroll to games-section
+          document.querySelector('.product-section').style.display = 'block';
+          document.querySelector('.games-section').style.display = 'block';
+          document.querySelector('.voucher-section').style.display = 'block';
+          document.querySelector('.games-section').scrollIntoView({ behavior: 'smooth' });
+        } else if (text === 'VOUCHER') {
+          // Show all sections and scroll to voucher-section
+          document.querySelector('.product-section').style.display = 'block';
+          document.querySelector('.games-section').style.display = 'block';
+          document.querySelector('.voucher-section').style.display = 'block';
+          document.querySelector('.voucher-section').scrollIntoView({ behavior: 'smooth' });
+        } else if (text === 'ENTERTAINMENT') {
+          // no entertainment section, show product as default
+          document.querySelector('.product-section').style.display = 'block';
+        }
+      });
+    });
+
+    // Set default active tab to ALL and show all sections
+    document.querySelector('.secondary-nav li.active').click();
+
+    // Search functionality
+    const searchForm = document.querySelector('.search-bar');
+    const searchInput = searchForm.querySelector('input');
+
+    const performSearch = () => {
+      const query = searchInput.value.toLowerCase().trim();
+      if (query === '') {
+        // If empty, show all
+        document.querySelectorAll('.product-item, .game-card, .voucher-item').forEach(item => {
+          item.style.display = 'block';
+        });
+        return;
+      }
+      // Hide all first
+      document.querySelectorAll('.product-item, .game-card, .voucher-item').forEach(item => {
+        item.style.display = 'none';
+      });
+      // Show matching product items
+      document.querySelectorAll('.product-item').forEach(item => {
+        const name = item.querySelector('.product-name').textContent.toLowerCase();
+        if (name.includes(query)) {
+          item.style.display = 'block';
+        }
+      });
+      // Show matching game cards
+      document.querySelectorAll('.game-card').forEach(card => {
+        const info = card.querySelector('.game-info').textContent.toLowerCase();
+        if (info.includes(query)) {
+          card.style.display = 'block';
+        }
+      });
+      // Show matching voucher items
+      document.querySelectorAll('.voucher-item').forEach(item => {
+        const alt = item.querySelector('img').alt.toLowerCase();
+        if (alt.includes(query)) {
+          item.style.display = 'block';
+        }
+      });
+      // Ensure all sections are visible for search results
+      document.querySelector('.product-section').style.display = 'block';
+      document.querySelector('.games-section').style.display = 'block';
+      document.querySelector('.voucher-section').style.display = 'block';
+    };
+
+    searchForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      performSearch();
+    });
+
+    searchInput.addEventListener('input', performSearch);
+
+    // About link functionality
+    document.getElementById('about-link').addEventListener('click', (e) => {
+      e.preventDefault();
+      document.querySelector('.about-section').scrollIntoView({ behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
